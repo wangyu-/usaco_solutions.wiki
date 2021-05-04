@@ -1,19 +1,19 @@
 * Chapter 1 Getting Started
   * Section 1.1
-    * TEXT Introduction
+    * TEXT Introduction (什么是UASCO,USACO的目标等等
   * Section 1.2
-    * TEXT Submitting Solutions
-    * TEXT Contest Problem Types
-    * TEXT Ad Hoc Problems
+    * TEXT Submitting Solutions (怎么提交solution
+    * TEXT Contest Problem Types (题目的分类，80%的题目可以分到16个类别里
+    * TEXT Ad Hoc Problems （什么是ad hoc问题， ad hoc就是不能归为well-study问题的问题
   * Section 1.3
-    * TEXT Complete Search
+    * TEXT Complete Search （"Keep It Simple, Stupid"。比赛的目的是过题，而不是设计最优算法。 暴力搜索是应该最先考虑的方法。
   * Section 1.4
-    * TEXT Greedy Algorithm
-    * TEXT Winning Solutions
+    * TEXT Greedy Algorithm （贪心算法。拓扑排序
+    * TEXT Winning Solutions （各种比赛策略。比如pick the stupidest that works，Generating vs. Filtering,Forward vs. Backward
   * Section 1.5
-    * TEXT More Search Techniques
+    * TEXT More Search Techniques (dfs,bfs,迭代加深。里面bfs和迭代加深的复杂度分析好像不是很对？
   * Section 1.6
-    * TEXT Introduction to Binary Numbers
+    * TEXT Introduction to Binary Numbers （二级制操作。里面有一张高级二进制操作的表。
 * Chapter 2 Bigger Challenges
   * Section 2.1
     * TEXT Graph Theory
