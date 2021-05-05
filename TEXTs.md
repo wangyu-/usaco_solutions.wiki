@@ -11,7 +11,7 @@
     * TEXT Greedy Algorithm （贪心算法。拓扑排序
     * TEXT Winning Solutions （各种比赛策略。比如pick the stupidest that works，Generating vs. Filtering,Forward vs. Backward
   * Section 1.5
-    * TEXT More Search Techniques (dfs,bfs,迭代加深。里面bfs和迭代加深的复杂度分析好像不是很对？
+    * TEXT More Search Techniques (dfs,bfs,迭代加深。里面bfs和迭代加深的复杂度分析好像不是很对？貌似不适用于可以用visited[]数组的情况
   * Section 1.6
     * TEXT Introduction to Binary Numbers （二进制操作。里面有一张高级二进制操作的表。
 * Chapter 2 Bigger Challenges
