@@ -17,7 +17,7 @@
 * Chapter 2 Bigger Challenges
   * Section 2.1
     * TEXT Graph Theory (什么是图。简单图，degree，邻接,稀疏图。图的表示，edge表，邻接矩阵，邻接表，隐含表示。连通性，子图。特殊图，树，森林,dag，完全图，二分图。
-    * TEXT Flood Fill Algorithms
+    * TEXT Flood Fill Algorithms (连通分量(无向图)，flood fill算法，包括dfs和bfs版本。flood fill在有向图上的应用 
   * Section 2.2
     * TEXT Data Structures
     * TEXT Dynamic Programming
